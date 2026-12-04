@@ -21,7 +21,7 @@
   "publisher": "step-security",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^3.0.0",
+    "@actions/core": "^3.0.1",
     "adm-zip": "^0.6.0",
     "axios": "^1.20.0",
     "js-yaml": "^4.1.1"
